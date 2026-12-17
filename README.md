@@ -60,7 +60,7 @@ Medical RAG Chatbot is a Retrieval-Augmented Generation (RAG)-powered medical qu
 
 ```bash
 # Clone
-git clone https://github.com/zakkou/Medical-RAG-Chatbot-using-Jenkins-Trivy-AWS-FAISS-Langchain.git
+git clone https://github.com/hamdisco22/Medical-RAG-Chatbot-using-Jenkins-Trivy-AWS-FAISS-Langchain.git
 cd Medical-RAG-Chatbot-using-Jenkins-Trivy-AWS-FAISS-Langchain
 
 # Virtual environment
